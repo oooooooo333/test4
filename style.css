@@ -34,3 +34,19 @@ html, body {
     background: transparent;
     cursor: pointer;
 }
+
+
+.whole-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: block;
+}
+
+.hotspot {
+    position: absolute;
+    display: block;
+    z-index: 2;
+    background: transparent;
+    cursor: pointer;
+}
