@@ -27,6 +27,7 @@ html, body {
     object-fit: fill;
 }
 
+
 .hotspot {
     position: absolute;
     display: block;
@@ -43,10 +44,22 @@ html, body {
     display: block;
 }
 
+
+.screen img {
+    animation: pageFade 0.65s ease-out;
+}
+
+@keyframes pageFade {
+    from {
+        opacity: 0.5;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
 .hotspot {
-    position: absolute;
-    display: block;
-    z-index: 2;
-    background: transparent;
-    cursor: pointer;
+    transition: background-color 0.25s ease;
 }
